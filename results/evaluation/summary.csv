@@ -1,0 +1,5 @@
+model,dataset,metric,score,correct,evaluated,total,coverage,category
+Google Word2Vec,WordSim-353,Spearman rho,0.6768634945641214,,351,353,0.9943342776203966,OVERALL
+Google Word2Vec,Google Analogy,Accuracy,0.2551747349526,4549,17827,19544,0.9121469504707327,OVERALL
+pWord2Vec HogBatch,WordSim-353,Spearman rho,0.6768634945641214,,351,353,0.9943342776203966,OVERALL
+pWord2Vec HogBatch,Google Analogy,Accuracy,0.2551747349526,4549,17827,19544,0.9121469504707327,OVERALL

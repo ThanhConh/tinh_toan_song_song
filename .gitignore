@@ -1,0 +1,55 @@
+# ============================================================
+# Compiled binaries
+# ============================================================
+pWord2Vec
+pWord2Vec_noBLAS
+pWord2Vec_openblas
+pWord2Vec_mpi
+baselines/google-word2vec/word2vec
+baselines/google-word2vec/word2phrase
+baselines/google-word2vec/distance
+baselines/google-word2vec/word-analogy
+baselines/google-word2vec/compute-accuracy
+
+# ============================================================
+# Training data (tải lại bằng data/getText8.sh / getBillion.sh)
+# ============================================================
+data/text8
+data/1b
+data/text8.gz
+data/1b.zip
+
+# ============================================================
+# Embedding output files (~195 MB mỗi file)
+# ============================================================
+results/embeddings/**/*.txt
+results/google/
+sandbox/
+vectors.txt
+*.vec
+
+# Giữ lại vocab (nhỏ, tái sử dụng được)
+!results/embeddings/text8_vocab.txt
+
+# ============================================================
+# Verbose training logs (~400-500 KB mỗi file)
+# ============================================================
+results/throughput/*.log
+results/throughput/**/*.log
+results/logs/
+results/sensitivity/*.log
+
+# Giữ lại summary + CSV (số liệu tổng kết, nhỏ)
+!results/throughput/*_summary.log
+!results/throughput/**/*_summary.log
+!results/sensitivity/*.csv
+
+# ============================================================
+# Python / Jupyter / build artifacts
+# ============================================================
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
